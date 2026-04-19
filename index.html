@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Waste Recycling App</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f9f4;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(to right,#2e7d32,#66bb6a);
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:#1b5e20;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    width:280px;
+    margin-top:20px;
+    border-radius:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.download{
+    text-align:center;
+    background:#e8f5e9;
+    border-radius:20px;
+    padding:40px;
+}
+
+.download button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    margin:10px;
+    font-size:1rem;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.download button:hover{
+    background:#1b5e20;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Coffee Waste Recycling App</h1>
+    <p>Save Cups. Save the Planet.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+</nav>
+
+<section class="hero" id="about">
+    <h2>Reduce Coffee Waste Easily</h2>
+    <p>
+        Our app helps coffee drinkers recycle cups, reuse coffee grounds,
+        and track their environmental impact.
+    </p>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee Cup">
+</section>
+
+<section id="features">
+    <h2 style="text-align:center;">App Features</h2>
+
+    <div class="features">
+
+        <div class="card">
+            <h3>📍 Recycling Map</h3>
+            <p>Find nearby recycling stations and cafés that accept reusable cups.</p>
+        </div>
+
+        <div class="card">
+            <h3>♻️ Reuse Coffee Grounds</h3>
+            <p>Learn how to compost, garden, clean, and upcycle used coffee grounds.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Impact Tracker</h3>
+            <p>Track how many cups you've saved and how much waste you've reduced.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔔 Smart Reminders</h3>
+            <p>Get reminders to bring your reusable cup before buying coffee.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="download" id="download">
+    <h2>Download Now</h2>
+    <p>Start reducing waste today.</p>
+    <button>App Store</button>
+    <button>Google Play</button>
+</section>
+
+<footer>
+    <p>© 2026 Coffee Waste Recycling App | Sustainable Future</p>
+</footer>
+
+</body>
+</html>
